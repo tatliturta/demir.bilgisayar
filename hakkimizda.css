@@ -1,0 +1,10 @@
+.about { background: #eaf0ff; display: flex; align-items: center; gap: 45px; min-height: 60vh; }
+.about-badge { min-width: 145px; height: 145px; border-radius: 30px; background: var(--navy); display: grid; place-items: center; color: white; font: 700 65px 'Space Grotesk'; box-shadow: 14px 14px 0 #b9caff; }
+.about > div:last-child { max-width: 650px; }
+.about h2 { margin-bottom: 12px; }
+.about p:last-child { color: #64718a; font-size: 13px; line-height: 1.8; }
+
+@media (max-width: 600px) {
+  .about { gap: 25px; align-items: flex-start; flex-direction: column; }
+  .about-badge { min-width: 90px; width: 90px; height: 90px; font-size: 42px; }
+}

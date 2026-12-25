@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demir Bilgisayar | İletişim</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="iletisim.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html"><span class="logo-mark">D</span><span>DEMİR <b>BİLGİSAYAR</b></span></a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="urunler.html">Ürünler</a>
+      <a href="parcalar.html">Parçalar</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button class="cart" id="cartButton">Sepetim <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="contact section" id="iletisim">
+      <div>
+        <p class="eyebrow">BİZE ULAŞIN</p>
+        <h2>Bir sorunuz mu var?</h2>
+        <p>Ürünler ve mağazamız hakkında bize mesaj bırakabilirsiniz.</p>
+      </div>
+      <form id="contactForm">
+        <input required type="text" placeholder="Adınız">
+        <input required type="email" placeholder="E-posta adresiniz">
+        <textarea required placeholder="Mesajınız"></textarea>
+        <button class="primary-btn" type="submit">Mesaj gönder →</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="index.html"><span class="logo-mark">D</span><span>DEMİR <b>BİLGİSAYAR</b></span></a>
+    <p>© 2026 Demir Bilgisayar · Öğrenci web tasarım projesi</p>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

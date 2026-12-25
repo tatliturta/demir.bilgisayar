@@ -1,0 +1,12 @@
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.contact p:not(.eyebrow) { color: #64718a; font-size: 13px; line-height: 1.8; }
+.contact form { display: grid; gap: 11px; }
+.contact input, .contact textarea { border: 1px solid var(--line); background: white; border-radius: 8px; padding: 12px 13px; font: 12px 'DM Sans'; outline: none; }
+.contact input:focus, .contact textarea:focus { border-color: var(--blue); }
+.contact textarea { min-height: 110px; resize: vertical; }
+.contact form .primary-btn { justify-content: center; }
+.form-message { font-size: 12px; color: #26734b; margin: 0; }
+
+@media (max-width: 600px) {
+  .contact { grid-template-columns: 1fr; gap: 25px; }
+}

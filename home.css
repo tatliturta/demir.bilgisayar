@@ -1,0 +1,42 @@
+.hero { min-height: 470px; background: linear-gradient(115deg, #101b31 0%, #182b4d 65%, #203c70 100%); color: white; padding: 70px 10%; display: flex; align-items: center; justify-content: space-between; position: relative; overflow: hidden; }
+.hero-copy { position: relative; z-index: 1; }
+.hero .eyebrow { color: #9bb6ff; }
+h1 { font-size: 62px; line-height: 1.02; margin: 0 0 18px; }
+h1 span { color: #83a4ff; }
+.hero-text { color: #c4cee0; max-width: 390px; line-height: 1.7; font-size: 14px; margin-bottom: 28px; }
+
+.hero-art { width: 43%; height: 310px; position: relative; }
+.glow { position: absolute; width: 310px; height: 240px; background: #4777ff; filter: blur(85px); opacity: .3; right: 0; top: 30px; }
+.monitor { position: absolute; right: 100px; top: 25px; width: 230px; height: 160px; background: #111722; border: 8px solid #303b4c; border-radius: 12px; box-shadow: 0 20px 45px #070d18; }
+.screen { height: 100%; background: radial-gradient(circle at 70% 30%, #527eff, #16284e 60%, #101b31); display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.screen span { font: 700 55px 'Space Grotesk'; color: white; }
+.screen small { font-size: 8px; letter-spacing: 3px; color: #c8d5ff; }
+.stand { position: absolute; width: 45px; height: 42px; background: #596579; left: 85px; bottom: -47px; clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%); }
+
+.case { position: absolute; right: 0; bottom: 10px; width: 125px; height: 205px; border: 7px solid #34445c; border-radius: 12px; background: linear-gradient(130deg, #202e43, #0d1422); box-shadow: 0 20px 45px #070d18; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 17px; }
+.fan { width: 65px; height: 65px; border: 5px solid #668aff; border-radius: 50%; box-shadow: 0 0 18px #4777ff, inset 0 0 15px #4777ff; }
+.f2 { border-color: #43d4d0; box-shadow: 0 0 18px #43d4d0, inset 0 0 15px #43d4d0; }
+.case-line { width: 80%; height: 3px; background: #52627c; }
+
+.hero-note { position: absolute; bottom: 22px; left: 10%; display: flex; align-items: center; gap: 12px; color: #9eacc4; font-size: 10px; }
+.hero-note b { font: 600 23px 'Space Grotesk'; color: #83a4ff; }
+
+.benefits { background: #fff; padding: 23px 10%; display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.benefits > div { display: flex; align-items: center; gap: 13px; }
+.benefits > div > span { font-size: 24px; }
+.benefits p { margin: 0; display: grid; gap: 4px; }
+.benefits b { font-size: 12px; }
+.benefits small { font-size: 10px; color: var(--muted); }
+
+@media (max-width: 850px) {
+  .hero { padding: 55px 7%; }
+  .hero-art { transform: scale(.8); transform-origin: right center; }
+}
+
+@media (max-width: 600px) {
+  .hero { min-height: 560px; display: block; padding: 55px 8%; }
+  .hero h1 { font-size: 51px; }
+  .hero-art { width: 100%; height: 240px; transform: scale(.75); transform-origin: top center; margin-top: 25px; }
+  .hero-note { left: 8%; }
+  .benefits { padding: 20px 7%; gap: 15px; flex-direction: column; }
+}
